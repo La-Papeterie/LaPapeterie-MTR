@@ -50,7 +50,7 @@
 - **Écrans de gare** : *Écran des départs* (bleu) et *Écran des arrivées* (vert), 3 blocs de large, à l’heure du jeu. Les trains viennent des horaires MTR de la gare : tous les joueurs voient la même chose. Clic droit = écran détaillé.
 - **Écrans d’aéroport** : *Écran des vols au départ* et *Écran des vols à l’arrivée* (fond noir : heure, vol, destination, porte, statut Embarquement / Dernier appel / Arrivé) et *Écran de porte d’embarquement* (prochain vol du quai le plus proche en grand, heure de départ et vol suivant). La porte est le quai MTR. Clic droit = écran détaillé.
 - **Heure Minecraft** : les écrans donnent l’heure de passage en heure du jeu. La vitesse du jour est mesurée en continu, donc l’heure reste juste avec un mod qui change la durée du jour (Time System Overclock…).
-- **Annonces en gare** : le *Détecteur de train* se pose **sous un rail**, comme l’annonceur de MTR. Quand un train passe dessus, l’annonce (jingle + phrase en voix de synthèse) est envoyée à tous les joueurs et sort des *Haut-parleurs de gare* de la gare choisie. Clic droit avec le **Pinceau** MTR : phrase, jingle (Carillon, Ding-dong, Trois tons, Arpège doux ou aucun), gare de diffusion et voix Piper (celles installées pour La Papeterie - ColonyLife : siwis, tom, upmc…), avec un bouton Écouter. Le son est en 3D comme les enceintes de La Papeterie - CinemaTV : chaque haut-parleur a son volume, son panoramique gauche/droite et son retard selon ta position.
+- **Annonces en gare** : le *Détecteur de train* se pose **sous un rail**, comme l’annonceur de MTR. Quand un train passe dessus, l’annonce (jingle + phrase en voix de synthèse) est envoyée à tous les joueurs et sort des *Haut-parleurs de gare* de la gare choisie. Clic droit avec le **Pinceau** MTR : phrase, jingle (Carillon, Ding-dong, Trois tons, Arpège doux ou aucun), gare de diffusion et voix Piper (celles installées pour La Papeterie - ColonyLife : siwis, tom, upmc…), avec un bouton Écouter. Le son est en 3D comme les enceintes de La Papeterie - Multimédia and More : chaque haut-parleur a son volume, son panoramique gauche/droite et son retard selon ta position.
 
 ### 💶 Billets
 
@@ -115,22 +115,21 @@ La Papeterie est une suite de mods développée par **Bready**, en collaboration
 |---|---|---|
 | [La Papeterie - ArchitectureCraft](https://github.com/Bready214/LaPapeterie-ArchitectureCraft) | Bready | Portage 1.20.1 d'ArchitectureCraft : toits, colonnes, arches, fenêtres, escaliers… |
 | [La Papeterie - Casino](https://github.com/Bready214/LaPapeterie-Casino) | Bready | Jetons de casino et caisse de change pour MineVegas Casino. |
-| [La Papeterie - CinemaTV](https://github.com/Bready214/LaPapeterie-CinemaTV) | Bready | Écrans de cinéma et télévisions avec un OS intégré et un navigateur web. |
+| [La Papeterie - Multimédia and More](https://github.com/La-Papeterie/LaPapeterie-MultimediaAndMore) | Bready | Téléphones, ordinateurs, télévisions et écrans de cinéma avec un vrai navigateur (ex-Multimédia and More et Multimédia and More). |
 | [La Papeterie - ColonyLife](https://github.com/Bready214/LaPapeterie-ColonyLife) | Bready | Citoyens MineColonies vivants : discussions par IA, mémoire, affinité. |
 | [La Papeterie - EarthHudFix](https://github.com/Bready214/LaPapeterie-EarthHudFix) | Bready | Masque les lignes de debug d'Earth Platform quand l'écran F3 est fermé. |
-| [La Papeterie - Économie](https://github.com/Yahiito/LaPapeterie-Economie) | Yahiito | Euros, comptes bancaires, cartes bancaires avec code, distributeurs. |
+| [La Papeterie - Économie](https://github.com/La-Papeterie/LaPapeterie-Economie) | Yahiito | Euros, comptes bancaires, cartes bancaires avec code, distributeurs. |
 | [La Papeterie - Electricity](https://github.com/Bready214/LaPapeterie-Electricity) | Bready | Électricité réaliste : volts, ampères, câbles, générateurs, batteries et machines. |
-| [La Papeterie - EssentialsX](https://github.com/Yahiito/LaPapeterie-EssentialsX) | Yahiito | Commandes essentielles (téléportation, admin, chat, modération) avec rôles et permissions. |
+| [La Papeterie - EssentialsX](https://github.com/La-Papeterie/LaPapeterie-EssentialsX) | Yahiito | Commandes essentielles (téléportation, admin, chat, modération) avec rôles et permissions. |
 | [La Papeterie - FlenixRoads](https://github.com/Bready214/LaPapeterie-FlenixRoads) | Bready | Portage 1.20.1 de FlenixRoads : routes à hauteur variable, peintures au sol, trottoirs. |
 | [La Papeterie - MalisisDoors](https://github.com/Bready214/LaPapeterie-MalisisDoors) | Bready | Portage 1.20.1 de MalisisDoors : portes animées et coulissantes, rideaux, digicode… |
-| [La Papeterie - MinePhone](https://github.com/Bready214/LaPapeterie-MinePhone) | Bready | Téléphones fonctionnels : carte SIM, appels, messages, photos, store d'applications, MineChats. |
-| [La Papeterie - MTR](https://github.com/Yahiito/LaPapeterie-MTR) | Yahiito | Addon Minecraft Transit Railway : rails tout droit et rapides, styles de voie, rames, écrans et annonces de gare. |
-| [La Papeterie - NoCraft](https://github.com/Yahiito/LaPapeterie-NoCraft) | Yahiito | Désactivation des recettes de craft en jeu, par recette ou par mod. |
+| [La Papeterie - MTR](https://github.com/La-Papeterie/LaPapeterie-MTR) | Yahiito | Addon Minecraft Transit Railway : rails tout droit et rapides, styles de voie, rames, écrans et annonces de gare. |
+| [La Papeterie - NoCraft](https://github.com/La-Papeterie/LaPapeterie-NoCraft) | Yahiito | Désactivation des recettes de craft en jeu, par recette ou par mod. |
 | [La Papeterie - PersoManager](https://github.com/Bready214/LaPapeterie-PersoManager) | Bready | Création et personnalisation du personnage (taille, carrure, tête, couleur, nom RP). |
-| [La Papeterie - Qualité](https://github.com/Yahiito/LaPapeterie-Qualite) | Yahiito | Un seul écran pour choisir la qualité des textures de chaque mod, de 16x16 à 512x512. |
-| [La Papeterie - Temps](https://github.com/Yahiito/LaPapeterie-Temps) | Yahiito | Durée des journées réglable, soleil qui se couche plus tard l'été, calendrier du monde commun aux mods. |
-| [La Papeterie - Véhicules](https://github.com/Yahiito/LaPapeterie-Vehicules) | Yahiito | Addon Immersive Vehicles : stations-service, radars, avis de contravention, cartes grises. |
-| [La Papeterie - WorldGuard](https://github.com/Yahiito/LaPapeterie-WorldGuard) | Yahiito | Régions protégées avec flags, membres et règles pour chaque mod installé. |
+| [La Papeterie - Qualité](https://github.com/La-Papeterie/LaPapeterie-Qualite) | Yahiito | Un seul écran pour choisir la qualité des textures de chaque mod, de 16x16 à 512x512. |
+| [La Papeterie - Temps](https://github.com/La-Papeterie/LaPapeterie-Temps) | Yahiito | Durée des journées réglable, soleil qui se couche plus tard l'été, calendrier du monde commun aux mods. |
+| [La Papeterie - Véhicules](https://github.com/La-Papeterie/LaPapeterie-Vehicules) | Yahiito | Addon Immersive Vehicles : stations-service, radars, avis de contravention, cartes grises. |
+| [La Papeterie - WorldGuard](https://github.com/La-Papeterie/LaPapeterie-WorldGuard) | Yahiito | Régions protégées avec flags, membres et règles pour chaque mod installé. |
 
 ## 📄 Crédits et licence
 
