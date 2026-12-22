@@ -2,6 +2,13 @@
 
 Entrées les plus récentes en haut. Voir `CLAUDE.md` : lire après chaque pull, compléter après chaque push.
 
+## 22/12/2026 - 1.3.0 : s'asseoir dans les véhicules, packs MTR inclus (Bready, avec Claude)
+
+- Clic droit sur un siège d'un véhicule MTR = assis, Maj = debout. 1009 véhicules couverts (MTR, La Papeterie, France, Renfe). Positions dans `vehicle_seats.json`, généré par `tools/gen_seats.py`.
+- Fabric : MTR France, AI Passengers, Map Overlay et Sign Addon embarqués dans le jar (`fabric/packs/`, jars non versionnés). Les retirer de `mods/`. Renfe et Traffic restent à part (licence).
+- Testé sur Fabric : serveur dédié avec deux clients, train à l'arrêt et en marche (virages compris), A320, téléphérique, et le pack complet en solo. Pas testé : version Forge en jeu (compilée seulement).
+- Attention : sièges trouvés par calcul, quelques-uns peuvent manquer ou être mal placés. Pas de siège dans les bateaux.
+
 ## 21/12/2026 - Documentation (Yahiito, avec Claude)
 
 - README : la suite présente La Papeterie - Quality of Life à la place des cinq mods réunis (Multimédia, PersoManager, Économie, Véhicules, Temps). Aucun changement de code.

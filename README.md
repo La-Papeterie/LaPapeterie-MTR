@@ -43,6 +43,7 @@
 - **Rames** : *Métro Papeterie*, *TER Papeterie*, *Intercité Papeterie* (électrique et diesel) et *Tram Papeterie* (livrées originales sur des modèles de MTR), plus la rame à grande vitesse *Grande Vitesse Papeterie* (modèle original, livrées argent/prune et bleu/rose), à choisir dans le dépôt MTR.
 - **Avion A320** : l’Airbus A320 de MTR a ses propres sons de réacteur (accélération et décélération), et une livrée **MineAir France** (compagnie inventée), à choisir dans le dépôt MTR.
 - **Marcher dans les rames** : s’accroupir (Maj) dans un véhicule MTR ne fait plus descendre ; on peut aussi monter en étant accroupi.
+- **S’asseoir** : clic droit sur un siège d’un train, d’un métro, d’un tram, d’un avion ou d’un téléphérique MTR (packs compris) ; s’accroupir (Maj) pour se relever. Un siège = un joueur, et tout le monde te voit assis.
 
 ### 🚉 Gares et aéroports
 
@@ -55,6 +56,19 @@
 ### 💶 Billets
 
 - **Billets en euros** : au distributeur de billets MTR, la recharge du solde se paie avec l’argent de **La Papeterie - Économie** (1 € = 1 de solde) : compte bancaire si tu as ta carte sur toi, sinon espèces. Les émeraudes ne servent plus.
+
+### 🎁 Packs MTR inclus (Fabric)
+
+Le jar Fabric contient déjà ces mods, inchangés : ne plus les mettre à part dans `mods/`.
+
+| Pack | Auteur | Licence |
+|---|---|---|
+| [MTR France Addon 2.0.1](https://github.com/MTR-France-Team/MTR-France-Addon) | Team MTR-FRA | MIT |
+| MTR AI Passengers 0.5.0 | MTRAIPassengers | MIT |
+| [MTR Map Overlay 1.6.1](https://github.com/teamCreating/MTR-Map-Overlay) | BenLi06 | MIT |
+| [MTR Sign Addon 1.1.4](https://github.com/MarcusIsLion/MTR-Sign-Addon) (sources) | MarcusIsLion | GPL-3.0 |
+
+*MTR Renfe Addon* et *MTR Traffic Addon* restent à installer à part : leur licence interdit de les redistribuer dans un autre mod.
 
 ## 📦 Installation
 
@@ -97,6 +111,7 @@ Aucune commande ni configuration.
 - Styles de voie et rames : fichier `assets/mtr/mtr_custom_resources.json`, que MTR fusionne avec le sien. Générés par `tools/gen_rails.js`, `tools/gen_vehicles.js <assets/mtr extrait du jar MTR>`, `tools/gen_a320.js <assets/mtr>` puis `tools/gen_resources.js`. Les logos de marques réelles sont effacés des livrées.
 - Blocs de gare : `tools/gen_blocks.js` (textures, modèles, blockstates, loot tables).
 - Billets : mixins sur `PacketAddBalance` (paiement via `EconomyAPI` / `CashHelper`) et `TicketMachineScreen` (prix en euros).
+- Sièges : `vehicle_seats.json`, calculé par `tools/gen_seats.py` à partir de la forme des modèles (à relancer quand un pack de véhicules change). Aucun paquet réseau : MTR transmet déjà la position des passagers, un joueur placé sur un siège est donc assis pour tous.
 - Les textures des connecteurs rapides sont celles du connecteur diamant de MTR, recolorées par `tools/gen_textures.js`.
 
 ## 🛠️ Compiler depuis les sources

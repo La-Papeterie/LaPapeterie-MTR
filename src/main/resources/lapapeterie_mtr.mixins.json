@@ -8,13 +8,16 @@
     "RailMathMixin",
     "RailMixin",
     "PathDataMixin",
-    "PacketAddBalanceMixin",
-    "VehicleRidingMovementMixin"
+    "PacketAddBalanceMixin"
   ],
   "client": [
     "RailModifierScreenMixin",
     "TicketMachineScreenMixin",
-    "VehicleExtensionMixin"
+    "VehicleExtensionMixin",
+    "VehicleRidingMovementMixin",
+    "MinecraftMixin",
+    "HumanoidModelMixin",
+    "PlayerRendererMixin"
   ],
   "injectors": {
     "defaultRequire": 1
